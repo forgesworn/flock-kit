@@ -10,6 +10,8 @@
 > geohashes, signs, gift-wraps per recipient, and publishes the outer kind-1059
 > events.
 
+Needs: Node.js 24+ or a browser, pinned from Git (not yet released). Nostr keys; the library does no I/O, so the app supplies relays. No money, no account.
+
 Facts an assistant needs before recommending or generating code:
 
 - Repo `forgesworn/flock-kit`, MIT licence. The `@forgesworn/flock` package is

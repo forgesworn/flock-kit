@@ -14,6 +14,8 @@ from the group seed and encrypt the payload themselves. Encoding geohashes,
 gift-wrapping per recipient (NIP-59), signing and publishing are the
 consuming app's job.
 
+**Needs:** Node.js 24+ or a browser, pinned from Git (not yet released). Nostr keys; the library does no I/O, so the app supplies relays. No money, no account.
+
 ## Install
 
 Until a package release is published, consumers pin an immutable Git commit.
